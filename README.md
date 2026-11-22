@@ -5,7 +5,7 @@
 ---
 
 ### My Projects:
-* Making a GTA VI emulator for PC 
+* Making a GTA VI emulator for PC: https://discord.gg/MmgGBaFPCe
 * Resident Evil 2 Remake (2019) Multiplayer Mod: https://github.com/Zwtzyyy/Resident-Evil-2-Multiplayer
 * Made Firewatch Multiplayer Mod: https://github.com/Zwtzyyy/Shoshone-Co-op-Firewatch
 * Working on Resident Evil 3 Multiplayer
@@ -25,6 +25,6 @@
 ### 🌐 Socials:
 
 * **Twitter:** [@Zwtzylol](https://x.com/Zwtzylol)
-* **Discord:** `7ds5`
+* **Discord:** `7ds5` here is a invite to my server with several projects: https://discord.gg/MmgGBaFPCe
 
 boring README ik idc
