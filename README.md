@@ -4,7 +4,8 @@
 
 ---
 
-### Projects I Made:
+### My Projects:
+* Making a GTA VI emulator for PC 
 * Resident Evil 2 Remake (2019) Multiplayer Mod: https://github.com/Zwtzyyy/Resident-Evil-2-Multiplayer
 * Made Firewatch Multiplayer Mod: https://github.com/Zwtzyyy/Shoshone-Co-op-Firewatch
 * Working on Resident Evil 3 Multiplayer
