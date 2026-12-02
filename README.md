@@ -11,13 +11,13 @@
 * Working on Resident Evil 3 Multiplayer
 * Working on L4D2 Project
 * Working on Rise Of The Tomb Raider Multiplayer Mod ( progress: https://www.youtube.com/watch?v=MUBFmgu1LVw )
-* Working on The Last Of Us II Multiplayer/Co-op ( like 90% done )
+* Working on The Last Of Us II Multiplayer/Co-op ( like 90% done edit: idc abt this project anymore)
 ---
 
 ### ⚡ About Me
 
 * **Focus:** Software Engineering & Game Modding
-* **Gaming / Modding Scene:** TLOU2, Resident Evil, Minecraft, Firewatch, L4D2
+* **Gaming / Modding Scene:** TLOU2, Resident Evil, Minecraft, Firewatch, L4D2 ROTTR, GTA VI, and way more
 * **Current Stack:** Python, TypeScript, Rust, C, C# and C++
 * i dont like open sourcing my shit but i hope this will make me do that  
 ---
